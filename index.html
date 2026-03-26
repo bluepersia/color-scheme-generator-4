@@ -19,5 +19,47 @@
     <link rel="stylesheet" href="./src/css/utilities.css" />
   </head>
 
-  <body></body>
+  <body>
+    <main>
+      <section class="color-gen">
+        <h2 class="sr-only">Color Scheme Generator</h2>
+        <header class="color-gen-controls">
+          <h3 class="sr-only">Controls</h3>
+          <form class="color-gen-controls__form">
+            <label for="color-gen-picker" class="sr-only">Pick a color</label>
+            <input
+              type="color"
+              id="color-gen-picker"
+              name="color"
+              class="color-gen-controls__color-picker"
+            />
+            <label for="color-gen-mode" class="sr-only"
+              >Pick a scheme type</label
+            >
+            <select
+              id="color-gen-mode"
+              name="mode"
+              class="color-gen-controls__mode"
+            >
+              <option value="monochrome">Monochrome</option>
+              <option value="monochrome-dark">Monochrome-dark</option>
+              <option value="monochrome-light">Monochrome-light</option>
+              <option value="analogic">Analogic</option>
+              <option value="complement">Complement</option>
+              <option value="analogic-complement">Analogic-complement</option>
+              <option value="triad">Triad</option>
+            </select>
+
+            <button type="submit" class="btn color-gen-controls__btn">
+              Get color scheme
+            </button>
+          </form>
+        </header>
+        <section class="color-gen-scheme">
+          <h3 class="sr-only">Color Scheme</h3>
+          <ul class="color-gen-scheme__list"></ul>
+        </section>
+      </section>
+    </main>
+  </body>
 </html>
