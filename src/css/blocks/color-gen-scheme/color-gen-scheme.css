@@ -1,0 +1,21 @@
+.color-gen-scheme__list {
+  list-style: none;
+  padding-left: 0;
+  display: flex;
+}
+
+.color-gen-scheme__color {
+  text-align: center;
+  flex-basis: 20%;
+}
+
+.color-gen-scheme__color-box {
+  height: 25rem;
+}
+
+.color-gen-scheme__color-hex {
+  color: var(--color-ffffff);
+  background-color: var(--color-1f2937);
+  padding: var(--s-300) 0;
+  font-size: var(--fs-100);
+}
