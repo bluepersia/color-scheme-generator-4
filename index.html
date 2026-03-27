@@ -29,11 +29,11 @@
 
   <body>
     <main>
-      <section class="color-gen">
+      <section class="color-gen" id="color-gen">
         <h2 class="sr-only">Color Scheme Generator</h2>
         <header class="color-gen-controls">
           <h3 class="sr-only">Controls</h3>
-          <form class="color-gen-controls__form">
+          <form class="color-gen-controls__form" data-form>
             <label for="color-gen-picker" class="sr-only">Pick a color</label>
             <input
               type="color"
@@ -65,7 +65,7 @@
         </header>
         <section class="color-gen-scheme">
           <h3 class="sr-only">Color Scheme</h3>
-          <ul class="color-gen-scheme__list"></ul>
+          <ul class="color-gen-scheme__list" data-list></ul>
         </section>
       </section>
     </main>
